@@ -1,44 +1,42 @@
-# Aryan Kumar
+# Hi, I'm Aryan Kumar 👋
 
-**Computer Science Engineering student (2027) | Software Development & QA**
+**Final-Year B.Tech CSE Student | Full-Stack & Backend Developer (MERN, Node.js, Python/Flask)**
 
-I am a final-year B.Tech student based in India, interested in building reliable web applications and understanding how software works end to end. I enjoy learning by building, testing workflows, and solving practical problems.
+I'm a Computer Science Engineering student at **Buddha Institute of Technology, Gaya (Bihar Engineering University, Patna)** with an **8.0 CGPA**, focused on building practical full-stack web applications and clean backend APIs. I'm actively looking for **Full-Stack, Backend, or Software Engineering internships and entry-level roles** (Remote / Delhi NCR / Noida / Kolkata / Pan-India).
 
-[LinkedIn](https://www.linkedin.com/in/aryan-mayank-482b97447) · [Featured project](https://github.com/Aryankumar486/hims-review-demo)
+---
 
-## Technical skills
+### 🚀 Featured Projects
 
-| Area | Tools & technologies |
-| --- | --- |
-| Languages | JavaScript, C++, Java, SQL |
-| Frontend | React, HTML, CSS |
-| Backend | Node.js, Express.js, REST APIs |
-| Databases | SQLite, MongoDB |
-| Developer tools | Git, GitHub, VS Code |
-| Quality assurance | Manual testing, test cases, bug reporting, workflow validation |
+- **[Hospital Information Management System (HIMS)](https://github.com/Aryankumar486/hims-review-demo)**  
+  Full-stack hospital workflow and patient-record management application built with **Node.js, JavaScript, SQLite, and HTML/CSS**.
+- **Full-Stack MERN Web Application**  
+  End-to-end web application featuring RESTful APIs, dynamic React UI, and database integration using **React.js, Node.js, Express.js, and MongoDB**.
+- **WhatShouldIWear-AI**  
+  Virtual try-on and outfit visualization web application built with **Python and Flask**.
+- **Personal Developer Portfolio**  
+  Responsive portfolio showcasing projects and technical skills using **HTML5, CSS3, and JavaScript**.
 
-## Featured project
+---
 
-### [Hospital Information Management System (HIMS)](https://github.com/Aryankumar486/hims-review-demo)
+### 🛠️ Tech Stack
 
-An AI-assisted web application demo for hospital reception and administration workflows, using fictional data.
+- **Languages:** JavaScript (ES6+), Python, Java, C++, C, SQL
+- **Frontend:** React.js, HTML5, CSS3
+- **Backend & Databases:** Node.js, Express.js, Flask, RESTful APIs, MongoDB, SQLite
+- **Core CS & Tools:** DSA, DBMS, Operating Systems, Git, GitHub, Postman, VS Code, Manual Testing, Power BI, MS Excel
 
-- Patient registration, appointments, consultation, bed allocation, billing and discharge.
-- Stack: JavaScript, Node.js, SQLite, HTML and CSS.
-- I personally practiced testing the billing, payment and discharge workflow, including verifying that a bed becomes available after discharge.
-- Includes project documentation and instructions for running the demo locally.
+---
 
-[Explore the repository](https://github.com/Aryankumar486/hims-review-demo)
+### 📜 Certifications
 
-## Experience & education
+- **Database Management Systems (DBMS)** — NPTEL
+- **Soft Skill Development** — NPTEL
+- **ADCA (Advanced Diploma in Computer Applications)** — MSME Certified
 
-- **Customer Care Officer, Voltas Service Centre:** CRM, service coordination, complaint resolution and escalations (Jan 2025 – present).
-- **B.Tech, Computer Science & Engineering:** Buddha Institute of Technology, Gaya (2023–2027, expected).
+---
 
-## Currently learning
+### 📫 Connect With Me
 
-- Stronger JavaScript and backend development fundamentals
-- SQL, REST API development and practical software testing
-- Writing maintainable code and clearer technical documentation
-
-**Open to paid internships and entry-level opportunities in software development, full-stack engineering, QA/testing and technical support.**
+- **Email:** aryank1654@gmail.com
+- **LinkedIn:** [LinkedIn Profile](https://in.linkedin.com/in/aryan-mayank-482b97447)
